@@ -1,0 +1,9 @@
+{
+  "name": "ai-dev-team",
+  "displayName": "ทีมครบจบ",
+  "version": "0.1.0",
+  "description": "ทีม AI Agent 4 ตัว: Planner, Developer, Reviewer และ Tester ที่เทสต์ด้วย Playwright",
+  "author": {
+    "name": "Nattanan"
+  }
+}

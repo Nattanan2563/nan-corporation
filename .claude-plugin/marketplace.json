@@ -1,0 +1,14 @@
+{
+  "name": "ai-dev-team",
+  "owner": {
+    "name": "Nattanan"
+  },
+  "description": "ทีม AI Agent สำหรับงาน dev",
+  "plugins": [
+    {
+      "name": "ai-dev-team",
+      "source": "./",
+      "description": "ทีม AI Agent 4 ตัว: Planner, Developer, Reviewer และ Tester ที่เทสต์ด้วย Playwright"
+    }
+  ]
+}
